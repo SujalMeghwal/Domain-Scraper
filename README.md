@@ -29,5 +29,3 @@ bash scraper.sh
 [+] Testing domain: www.invalid-domain.com
 [+] Domain www.invalid-domain.com is DOWN!
 ````
-## Credits
-This script was created by SecuritySphinx
